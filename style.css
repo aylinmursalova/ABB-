@@ -1,0 +1,162 @@
+header{
+height: 70px;
+max-width: 1150px;
+margin: 0 auto;   
+padding: 0 20px;
+align-items: center;
+display: flex;
+}
+.menu{
+    padding: 50px
+
+}
+header a{
+    text-decoration: none;
+    color: #333;
+    padding: 50px 10px 10px 10px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+header a:hover{
+    color: #0056b3;
+}
+
+nav{
+    max-width: 100%;
+    background-color: #f0f0f0;
+    padding: 0px;
+}
+.logo img{
+    height: 40px;
+    width: auto;
+    display: block;}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 50px 20px 20px 20px;
+  max-width: 1150px;
+  margin: 0 auto;   
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f0f0;
+}
+
+.card {
+  border-radius: 30px; 
+  padding: 30px;
+  position: relative;
+  overflow: hidden;
+  border: none; 
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+  position: relative;
+  
+}
+.arrow{
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+    background-color: #f0f0f0;
+    position: absolute;
+    top: 25px;   
+    right: 25px;
+    text-align: center;
+    display: flex;         
+    align-items: center;   
+    justify-content: center;
+}
+.bottom-row .card {
+    flex: 1; 
+}
+.card-sekil{
+    height: 130px;
+    width: auto;
+    position: absolute;
+    bottom: 0px;    
+    right: 0px; 
+}
+.alpha-card {
+  background-color: #0056b3; 
+  color: white;
+  flex: 2; 
+}
+.grid-row {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+}
+
+.card-height{height: 250px;}
+
+.white-card {
+  background-color: white;
+  color: #333;
+  flex: 1;
+}
+
+
+.order-btn {
+  background: white;
+  color: #0056b3;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.grid-row {
+  display: flex;
+  gap: 20px;
+}
+.surkec{
+padding: 40px 20px;
+text-align: center;
+  font-family: 'Poppins', sans-serif;
+width: 100%;
+}
+.surkec h3{
+    text-align: center;
+}
+.grid {
+    color: #7a7d82;
+    margin-bottom: 30px;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.container1 {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr); 
+    gap: 30px 130px; 
+    margin: auto; 
+    max-width: 1150px;
+    
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.item img {
+    width: 60px; 
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.item p {
+    font-size: 14px;
+    color: #333;
+    margin: 0;
+    line-height: 1.2;
+    max-width: 100px; 
+}
+.grid{
+    text-align: center;
+}

@@ -1,0 +1,1307 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter';
+}
+
+.desktopmenu {
+    display: none;
+}
+
+.mobilemenu {
+    margin: 15px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mobilelogo a img {
+    width: 70px;
+}
+
+.mobilecontact {
+    display: flex;
+    gap: 10px;
+    color: #7a7d82;
+}
+
+.mobilecontact hr {
+    height: 20px;
+    border: 1px solid #d8d8d8;
+}
+
+.zeng {
+    display: flex;
+    gap: 5px;
+}
+
+.cardstop {
+    display: flex;
+    flex-direction: column;
+}
+
+.cardstopleft {
+    background-color: #1b63ed;
+    margin: 10px 10px;
+    border-radius: 20px;
+    display: flex;
+}
+
+.cardstoplefttext {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    width: 50%;
+    margin-left: 20px;
+}
+
+.cardstopleftimg {
+    width: 40%;
+    margin-top: 220px;
+    margin-left: 60px;
+}
+
+.cardstopleftimg img {
+    width: 100%;
+}
+
+#topleft1 {
+    width: 120px;
+    height: 40px;
+    background-color: #467cf1;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    color: #fff;
+    margin: 10px 0 0 10px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+#topleft2 {
+    width: 120px;
+    height: 40px;
+    background-color: #fff;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    margin: 0 0 10px 10px;
+    margin-top: 40px;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.cardstopright {
+    position: relative;
+    border: 1px solid #fff;
+    margin: 10px auto;
+    border-radius: 20px;
+    background-color: #fff;
+    width: 95%;
+    height: 35vh;
+}
+
+.cardstoprighttext {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin: 20px 0 0 20px;
+}
+
+.cardstoprighttext p {
+    width: 45%;
+}
+
+.cardstoprightimg {
+    position: absolute;
+    width: 50%;
+    right: 0;
+    bottom: 0;
+}
+
+.cardstoprightimg img {
+    width: 100%;
+}
+
+.cardstoprightimg img:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+    transition: .5s;
+}
+
+.cardsbottom {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cardsbottom1 {
+    width: 95%;
+    height: 30vh;
+    position: relative;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 20px;
+}
+
+.cardsbottom1text {
+    width: 55%;
+    padding: 25px 0 0 25px;
+}
+
+.cardsbottom1img {
+    width: 25%;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    margin-top: 20px;
+}
+
+.cardsbottom1img img {
+    width: 100%;
+}
+
+.cardsbottom1img img:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+    transition: .5s;
+}
+
+.kecidler {
+    padding-top: 50px;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.icons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin: 0 auto;
+    max-width: 800px;
+    padding-top: 20px;
+    cursor: pointer;
+}
+
+.icon {
+    width: 25%;
+}
+
+.icon img {
+    width: 100%;
+}
+
+.abbcard {
+    display: flex;
+    flex-direction: column;
+}
+
+.abbcardtext1 {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+}
+
+.abbcardtext1 img {
+    height: 40px;
+}
+
+.abbcardtext2 {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    padding-left: 20px;
+}
+
+.abbcardtext3 {
+    display: flex;
+    text-align: center;
+    gap: 10px;
+    padding: 30px 20px;
+}
+
+.abbcardtext4 {
+    padding-left: 20px;
+}
+
+.abbcardtext4 button {
+    border-radius: 12px;
+    border: none;
+    background-color: #1b63ed;
+    color: #fff;
+    width: 130px;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.abbcardtext5 {
+    padding: 20px 0 0 20px;
+}
+
+.abbcardimg {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.abbcardimg img {
+    width: 100%;
+}
+
+.limittext {
+    display: flex;
+    gap: 5px;
+    font-size: 24px;
+    justify-content: center;
+    margin-top: 2px;
+}
+
+.limittext2 {
+    color: #7a7d82;
+    text-align: center;
+    margin: auto;
+    margin-top: 10px;
+    font-size: 18px;
+    width: 80%;
+}
+
+.limitform {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    margin: auto;
+    padding-top: 20px;
+    justify-content: center;
+}
+
+.limitform form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.check {
+    padding: 40px 0;
+}
+
+.box {
+    padding: 20px 0;
+    text-align: left;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.check button {
+    padding: 20px;
+    border-radius: 15px;
+    border: none;
+    color: #7a7d82;
+    font-size: 16px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.check button:hover {
+    background-color: #1b63ed;
+    color: #fff;
+    transition: .5s;
+}
+
+.limitform input {
+    border-radius: 3px;
+    border: 1px solid gray;
+    height: 45px;
+    padding-left: 10px;
+}
+
+.main2 {
+    width: 100%;
+    border-top: 1px solid black;
+    border-radius: 25px;
+}
+
+.futuretext {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.futuretext h2 {
+    font-size: 32px;
+    font-weight: 600;
+    width: 70%;
+    text-align: center;
+}
+
+.futuretext p {
+    text-align: center;
+    width: 90%;
+    color: #c5c6c8;
+    margin-top: 40px;
+}
+
+.futuretext button {
+    margin-top: 30px;
+    width: 120px;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    color: black;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.futureimg {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.futureimg img {
+    width: 90%;
+    margin-bottom: 50px;
+}
+
+.main3 {
+    margin-top: -50px;
+    background-color: #fff;
+    border-radius: 30px;
+    padding-bottom: 30px;
+}
+
+.main3header {
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+.main3headertext h2 {
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.kampaniyacards {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.kampaniyacard {
+    margin: 0 auto;
+    background-color: #f5f5f5;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 0 15px;
+}
+
+.kampaniyacardtext {
+    padding: 20px 40px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.kampaniyacardtext h4 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.kampaniyacardimg {
+    width: 100%;
+}
+
+.kampaniyacardimg img {
+    width: 100%;
+}
+
+.hesablama {
+    padding-top: 30px;
+}
+
+.hesablamatext p {
+    font-size: 28px;
+    padding-top: 15px;
+    text-align: center;
+}
+
+.hesablamalist ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    color: #7a7d82;
+    margin-bottom: 20px;
+}
+
+
+.diagram1 {
+    margin-bottom: 20px;
+}
+
+.diagram1text {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.odeniscard {
+    margin: 0 auto;
+    background-color: #1b63ed;
+    border-radius: 20px;
+    margin: 0 15px;
+    color: #fff;
+}
+
+.odeniscardtext {
+    padding: 10px 20px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.odeniscardtext button {
+    width: 150px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.odeniscardtext button:hover {
+    background-color: #f5f5f5;
+}
+
+.valyuta {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 30px;
+    justify-content: center;
+}
+
+.rates-card {
+    background-color: #000;
+    color: #fff;
+    padding: 40px;
+    border-radius: 30px;
+    width: 100%;
+    max-width: 550px;
+    min-height: 400px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.header h2 {
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.header .date {
+    color: #777;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.all-link {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.rates-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-top: 1px solid #333;
+}
+
+.rates-table th {
+    text-align: left;
+    padding: 20px 0;
+    color: #777;
+    font-weight: normal;
+}
+
+.rates-table td {
+    padding: 15px 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.konverter-card {
+    background-color: #f5f6f8;
+    padding: 40px;
+    border-radius: 30px;
+    width: 100%;
+    max-width: 400px;
+    position: relative;
+    min-height: 400px;
+}
+
+.card-image {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    width: 80px;
+    height: auto;
+    object-fit: contain;
+}
+
+.konverter-card h2 {
+    font-size: 30px;
+    margin-bottom: 40px;
+    color: #1a1a1a;
+    width: 60%;
+    line-height: 1.1;
+}
+
+.input-group {
+    background: #fff;
+    border-radius: 15px;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
+}
+
+.input-group input {
+    border: none;
+    outline: none;
+    font-size: 20px;
+    width: 50%;
+    color: #333;
+}
+
+.currency-select {
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.swap-container {
+    position: relative;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 5;
+}
+
+.swap-btn {
+    background: #2b6df5;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 5px solid #f5f6f8;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.2s;
+}
+
+.swap-btn:hover {
+    transform: scale(1.1);
+}
+
+.xidmetler {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.xidmetlercard {
+    background-color: #f5f5f5;
+    border-radius: 20px;
+    width: 190px;
+    height: 150px;
+    margin: auto;
+}
+
+.xidmetlercard:hover {
+    background-color: #1b63ed;
+    transition: .3s;
+    color: #fff;
+}
+
+.xidmeticon i {
+    color: #1b63ed;
+}
+
+.xidmetlercard:hover .xidmeticon i {
+    color: #fff;
+}
+
+.main4 {
+    border-radius: 25px;
+    background-color: #2279ed;
+    margin-top: 30px;
+}
+
+.mobileapp {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    gap: 15px;
+}
+
+.install {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.install a i {
+    font-size: 25px;
+    padding: 10px 25px;
+    background-color: #2270c9;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.desktopapp {
+    display: none;
+}
+
+#desktopmelumat {
+    display: none;
+}
+
+.part2 {
+    display: flex;
+    flex-direction: column;
+}
+
+.part2card {
+    display: flex;
+    border-radius: 20px;
+    background-color: #fff;
+    width: 90%;
+    margin: auto;
+}
+
+.part2text {
+    margin: 15px 0 0 15px;
+    width: 60%;
+}
+
+.part2text button {
+    padding: 8px;
+    background-color: #1b63ed;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+}
+
+.part2text button:hover {
+    background-color: #134fc2;
+    transition: .3s;
+}
+
+.rating {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+
+.ratingulduzlar {
+    font-size: 30px;
+    display: flex;
+    background-color: #f5f5f5;
+    color: #e3e3e3;
+    width: 250px;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+}
+
+.alt-hisse {
+    background-color: #1a1f26;
+    color: #ffffff;
+    padding: 40px 0;
+    font-family: Arial, sans-serif;
+}
+
+.konteyner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.ust-blok {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.elaqe-setri {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.kartlar-sahesi {
+    display: flex;
+    gap: 20px;
+}
+
+.mobil-tetbiq,
+.karyera-bloku {
+    background-color: #252b35;
+    padding: 20px;
+    border-radius: 12px;
+    width: 250px;
+}
+
+.karyera-btn {
+    background-color: #0056b3;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.naviqasiya-menyusu {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+}
+
+.meny-sutun h4 {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #888;
+}
+
+.meny-sutun ul {
+    list-style: none;
+    padding: 0;
+}
+
+.meny-sutun ul li {
+    margin-bottom: 8px;
+}
+
+.meny-sutun ul li a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.ayirici-xett {
+    border: 0;
+    border-top: 1px solid #333;
+}
+
+.alt-limit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.sosial-sebekeler a {
+    color: white;
+    margin: 0 10px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+
+.footer {
+    background: radial-gradient(circle at top, #2f3540, #1b1f26);
+    color: #e5e7eb;
+    padding: 50px 80px;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.footer-ust {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.footer-blok {
+    max-width: 300px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer-blok p {
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #cfd3da;
+}
+
+.footer-blok h4 {
+    margin-bottom: 10px;
+}
+
+.btn {
+    padding: 10px 18px;
+    background: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn.mavi {
+    background: #2563eb;
+    color: #fff;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.footer-xett {
+    height: 1px;
+    background: #3a3f48;
+    margin: 40px 0;
+}
+
+.footer-alt {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 40px;
+}
+
+.menu h5 {
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+.menu ul {
+    list-style: none;
+}
+
+.menu li {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #cfd3da;
+    cursor: pointer;
+}
+
+.menu li:hover {
+    color: #fff;
+}
+
+.footer-asagi {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.sosial {
+    display: flex;
+    gap: 15px;
+}
+
+.sosial img {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+.sosial img:hover {
+    opacity: 1;
+}
+
+.copyright {
+    font-size: 13px;
+    color: #cfd3da;
+    white-space: nowrap;
+}
+
+.emekdaslar {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.emekdaslar img {
+    height: 42px;
+    max-width: 120px;
+    object-fit: contain;
+    opacity: 0.85;
+}
+
+.emekdaslar img:hover {
+    opacity: 1;
+}
+
+
+
+@media only screen and (min-width: 1200px) {
+    .mobilemenu {
+        display: none;
+    }
+
+    .desktopmenu {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 15px 25px;
+        gap: 50px;
+    }
+
+    .desktoplogo {
+        margin-left: 100px;
+    }
+
+    .desktoplogo a img {
+        width: 90px;
+    }
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 40px;
+    }
+
+    nav li a {
+        font-weight: 500;
+    }
+
+    nav li a:hover {
+        color: #1b63ed;
+        transition: .3s;
+    }
+
+    .desktopcontact {
+        margin-left: 100px;
+        margin-right: 100px;
+        display: flex;
+        gap: 20px;
+        color: #7a7d82;
+        align-items: center;
+    }
+
+    .desktopcontact hr {
+        height: 20px;
+        border: 1px solid #d8d8d8;
+    }
+
+    #xidmet {
+        border: 0;
+        border-radius: 5px;
+        background-color: #1b63ed;
+        color: #fff;
+        width: 160px;
+        height: 40px;
+        cursor: pointer;
+    }
+
+    #xidmet:hover {
+        background-color: #0c4cc4;
+        transition: .3s;
+    }
+
+    .cardstop {
+        flex-direction: row;
+        padding-top: 40px;
+        max-width: 90%;
+        margin: auto;
+    }
+
+
+    .cardstopleft {
+        justify-content: space-evenly;
+        width: 60%;
+        height: 50vh;
+        align-items: center;
+        margin: auto;
+    }
+
+    .cardstopleftimg {
+        margin: initial;
+    }
+
+    .cardstopright {
+        width: initial;
+        height: initial;
+    }
+
+    .cardstoprighttext p {
+        width: 80%;
+    }
+
+    .cardstoprightimg {
+        right: 20px;
+        bottom: 10px;
+    }
+
+    .cardsbottom {
+        flex-direction: row;
+        width: 87%;
+        margin: auto;
+        padding-top: 40px;
+    }
+
+    .cardsbottom1text {
+        display: flex;
+        flex-direction: column;
+        margin-top: 40px;
+    }
+
+    .icons {
+        flex-wrap: nowrap;
+        gap: 30px;
+        padding-bottom: 30px;
+    }
+
+    .digicard {
+        padding-bottom: 50px;
+    }
+
+    .abbcard {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .abbcardimg img {
+        width: 50%;
+        float: right;
+        margin-right: 100px;
+    }
+
+    .abbcardtext {
+        margin-left: 150px;
+    }
+
+    .abbcardtext1 img {
+        width: 30%;
+        height: 30%;
+    }
+
+    .abbcardtext4 button:hover {
+        background-color: #134fc2;
+    }
+
+    .limitform {
+        flex-direction: row;
+    }
+
+    .check {
+        width: 70%;
+        padding: initial;
+        margin-left: 30px;
+    }
+
+    .main2 .container {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .futuretext {
+        display: flex;
+        width: 50%;
+        text-align: left;
+        justify-content: left;
+        align-items: center;
+        margin-left: 60px;
+    }
+
+    .futuretext h2 {
+        font-size: 50px;
+        margin-bottom: 30px;
+        text-align: left;
+    }
+
+    .futuretext p {
+        text-align: left;
+    }
+
+    .futureimg img {
+        width: 60%;
+    }
+
+    .kampaniyacards {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .kampaniyacard {
+        width: 25%;
+    }
+
+    .diagram {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .diagram1 {
+        width: 50%;
+    }
+
+    .odenissistem {
+        width: 50%;
+        margin: auto;
+    }
+
+    .xidmetler {
+        max-width: 60%;
+    }
+
+    .valyuta {
+        flex-direction: row;
+    }
+
+    .mobileapp {
+        display: none;
+    }
+
+    .desktopapp {
+        display: flex;
+    }
+
+    .desktopapptext {
+        display: flex;
+        flex-direction: column;
+        margin-top: 50px;
+    }
+
+    .desktoptext {
+        margin: 60px 0 0 120px;
+    }
+
+    .qrkod {
+        display: flex;
+        padding-left: 120px;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .xebertext p {
+        font-size: 48px !important;
+    }
+
+    #allnews {
+        font-size: initial !important;
+    }
+
+    .xebercards {
+        flex-direction: row !important;
+    }
+
+    .xebercard {
+        width: 300px !important;
+    }
+
+    .xebercardimg {
+        width: 350px;
+    }
+
+    #elavemelumat:hover {
+        text-decoration: underline;
+    }
+
+    #desktopmelumat {
+        display: initial;
+    }
+
+    .part2text {
+        margin: auto;
+        padding-top: 10px;
+        text-align: center;
+    }
+
+    .part2cards {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        max-width: 80%;
+        margin: auto;
+    }
+
+    .part2card {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .part2img {
+        margin: auto;
+    }
+
+    .rating {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .ratingtext {
+        margin-left: 30px;
+    }
+
+    #fikirler {
+        font-size: 18px !important;
+        margin-left: 140px;
+    }
+
+    .ratingulduzlar {
+        margin-right: 140px;
+    }
+
+    .ratingulduzlar i:hover {
+        color: #1b63ed;
+    }
+
+    .emekdaslar {
+        display: flex;
+    }
+
+    .emekdaslar img {
+        max-width: 30%;
+        object-fit: contain;
+    }
+
+    .footer-asagi {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .copyright {
+        white-space: normal;
+    }
+}
